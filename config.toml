@@ -1,0 +1,3 @@
+# Warna tombol, slider, dan progress bar. Warna kartu/banner diatur di utils.py (bagian EDIT WARNA).
+[theme]
+primaryColor = "#1B8F8C"
