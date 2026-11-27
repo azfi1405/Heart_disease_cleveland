@@ -39,8 +39,8 @@ WARNA_NETRAL = "#6c757d"    # garis bantu, pembanding
 # Anggota kelompok (isi NIM yang masih kosong)
 ANGGOTA = [
     ("Azfi Muhajir", "231011400341"),
-    ("Agnes Laurencia", ""),
-    ("Fickar Adirangga", ""),
+    ("Agnes Laurencia", "231011403216"),
+    ("Fickar Adirangga", "231011402270"),
 ]
 
 NUM = ["age", "trestbps", "chol", "thalach", "oldpeak"]
